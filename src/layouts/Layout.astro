@@ -7,6 +7,8 @@
  */
 
 import { projects } from '../data/projects';
+import { education, programs } from '../data/education';
+import { recognitions } from '../data/experience';
 
 interface Props {
   title?: string;
@@ -50,6 +52,7 @@ const keywords = [
   'agentes de IA',
   'MCP servers',
   'Stripe Connect',
+  'LangChain LangGraph RAG',
   'plataformas SaaS',
   'portafolio desarrollador Colombia'
 ].join(', ');
@@ -148,15 +151,33 @@ const isProduction = import.meta.env.PROD;
           },
           "worksFor": {
             "@type": "Organization",
-            "name": "Asy Neuronal",
-            "url": "https://asy-neuronal.com/",
-            "description": "Ingeniería de software: agentes de IA en producción y modernización de sistemas legados."
+            "name": "Galatea Labs",
+            "url": "https://galatealabs.ai"
           },
           "founder": {
             "@type": "NGO",
             "name": "Fundación Núcleo Digital",
             "url": "https://competencias.fundacion-nucleodigital.org/"
           },
+          "alumniOf": [...new Set(education.map((e) => e.institution))].map((name) => ({
+            "@type": "EducationalOrganization",
+            "name": name
+          })),
+          "hasCredential": [
+            ...education.map((e) => ({
+              "@type": "EducationalOccupationalCredential",
+              "name": e.degree,
+              "credentialCategory": "degree",
+              "recognizedBy": { "@type": "Organization", "name": e.institution }
+            })),
+            ...programs.map((p) => ({
+              "@type": "EducationalOccupationalCredential",
+              "name": p.name,
+              "credentialCategory": "certificate",
+              "recognizedBy": { "@type": "Organization", "name": p.issuer }
+            }))
+          ],
+          "award": recognitions.map((r) => `${r.title} — ${r.issuer} (${r.year})`),
           "hasOccupation": {
             "@type": "Occupation",
             "name": "Full-Stack Developer",

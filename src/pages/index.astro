@@ -13,6 +13,7 @@ import ProjectExpanded from '../components/portfolio/ProjectExpanded.astro';
 import PortfolioHeader from '../components/portfolio/PortfolioHeader.astro';
 import ControlsHint from '../components/portfolio/ControlsHint.astro';
 import AboutSection from '../components/portfolio/AboutSection.astro';
+import ExperienceSection from '../components/portfolio/ExperienceSection.astro';
 import EducationSection from '../components/portfolio/EducationSection.astro';
 import ContactSection from '../components/portfolio/ContactSection.astro';
 import SectionTitle from '../components/portfolio/SectionTitle.astro';
@@ -54,12 +55,17 @@ import { projects } from '../data/projects';
         <AboutSection />
       </section>
 
-      <!-- Section 3: Education -->
+      <!-- Section 3: Experience -->
+      <section id="section-experience" class="portfolio__section portfolio__section--experience">
+        <ExperienceSection />
+      </section>
+
+      <!-- Section 4: Education -->
       <section id="section-education" class="portfolio__section portfolio__section--education">
         <EducationSection />
       </section>
 
-      <!-- Section 4: Contact -->
+      <!-- Section 5: Contact -->
       <section id="section-contact" class="portfolio__section portfolio__section--contact">
         <ContactSection />
       </section>
@@ -214,6 +220,7 @@ import { projects } from '../data/projects';
         const sectionNames: Record<string, string> = {
           projects: 'Proyectos',
           about: 'Sobre Mí',
+          experience: 'Experiencia',
           education: 'Formación',
           contact: 'Contacto'
         };
@@ -305,6 +312,11 @@ import { projects } from '../data/projects';
 
   /* About section - auto height based on content */
   .portfolio__section--about {
+    min-height: auto;
+  }
+
+  /* Experience section - auto height based on content */
+  .portfolio__section--experience {
     min-height: auto;
   }
 

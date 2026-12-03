@@ -12,10 +12,33 @@
 
 ## Stack principal
 
-Backend: Node.js, TypeScript, NestJS, Express, PHP
+Backend: Node.js, TypeScript, NestJS, Express, Java (Spring Boot), Python
 Frontend: React, Vue.js, Next.js, Astro, TailwindCSS
 Datos: PostgreSQL, MongoDB, MySQL, Redis, Firebase
-IA y cloud: AI Agents, MCP Servers, RAG, LLMs, Google Cloud, Docker
+IA y cloud: AI Agents, MCP Servers, RAG, LangChain, LangGraph, n8n, Google Cloud, Docker
+
+## Experiencia
+
+- Founding Developer — Galatea Labs (dic 2025 - actualidad, remoto)
+- Tech Lead y Desarrollador Full-Stack — AIA Technology Inc., Miami (jun 2025 - dic 2026, remoto)
+- CTO y Tech Lead — Texelbit, Floridablanca (feb 2024 - nov 2026)
+- Capacitador en Desarrollo de Software e IA — S3Media, grupos del SENA CSET (2025 - actualidad)
+- Desarrollador Web en prácticas — Distribuciones Pastor Julio Delgado (2024)
+
+## Reconocimientos
+
+- Santander Accesible, plataforma de turismo accesible que lideró, reconocida en INNOVAÉTICA 2026 (SENA Regional Santander)
+- Empresa mentora en Colombia 5.0 Santander 2026, en representación de Texelbit
+
+## Formación
+
+- Ingeniería de Software (en curso, 8.º semestre) — Corporación Universitaria Tecnológica del Oriente
+- Tecnólogo en Análisis y Desarrollo de Software — SENA (2022-2024)
+- ONE AI for Tech — Oracle Next Education + Alura (2026): 5 formaciones, 154 h en agentes de IA (LangGraph), RAG avanzado (LangChain), orquestación de LLMs, n8n y Oracle Cloud Infrastructure
+- ONE G6 Back-end — Oracle Next Education + Alura (2024): 6 formaciones, 286 h en Java y Spring Boot
+- Full Stack Open — University of Helsinki (2025-2026)
+- Técnico en Mantenimiento de Equipos de Cómputo — SENA (2013)
+- Más de 60 cursos certificados en IA, back-end, cloud, ciberseguridad y datos (SENA, Alura, Cisco, AWS Educate)
 
 ## Proyectos destacados
 
@@ -46,6 +69,34 @@ Rol: Fundador & Full-Stack Developer
 Stack: React, TypeScript, Vite, PWA, Tiempo Real, Impacto Social
 
 Plataforma web de la Fundación Núcleo Digital (Bucaramanga, Santander) para organizar competencias de tecnología — hackathones, retos de programación, olimpiadas y retos de innovación y emprendimiento — dirigidas a barrios populares, comunidades y empresas. Cubre el ciclo completo del evento: creación de la convocatoria, inscripción y armado de equipos, asignación de jurados, evaluación con rúbrica multi-criterio y ranking en vivo durante la jornada. Es un proyecto de impacto social sin ánimo de lucro donde también figuro como fundador y representante legal de la fundación, además de responsable técnico de la plataforma.
+
+### Santander Accesible — https://dev.turismo-santander.desarrollos-pablo-carvajal.com/
+
+Rol: Líder de desarrollo & Arquitecto
+Stack: React 19, TypeScript, NestJS, Prisma, MapLibre, Accesibilidad (WCAG), GSAP
+
+Lideré, con aprendices del SENA CSET y en convenio con la Gobernación de Santander, el desarrollo de Santander Accesible — “Ojos, oídos y pasos libres” —, plataforma de turismo accesible reconocida en INNOVAÉTICA 2026 (SENA Regional Santander). Conecta la oferta turística del departamento con personas con distintas formas de movilidad, visión y audición. El frontend es una SPA en React 19 + TypeScript + Vite con mapas MapLibre, animaciones GSAP y pruebas automáticas de accesibilidad (axe) en el pipeline; el backend es una API NestJS con Prisma y Redis que documenté de punta a punta: autenticación con 2FA, permisos por rol, protección CSRF, cifrado a nivel de campo, patrón outbox, feature flags, i18n, observabilidad y cumplimiento de la Ley 1581 de protección de datos.
+
+### Proyectos SENA 2026 — https://presentacion-proyectos-sena-2026.pages.dev/
+
+Rol: Diseño & Desarrollo Front-end
+Stack: Astro, GSAP, TypeScript, Cloudflare Pages, Accesibilidad (WCAG), Storytelling
+
+Diseñé y desarrollé la presentación interactiva “Proyectos SENA 2026” para el Centro de Servicios Empresariales y Turísticos (CSET) del SENA. Recorre los seis desarrollos gestionados en el año — Portal de Metaversos SENA CSET, Supermarket SENA Tycoon, Laboratorio de Gestión Documental en el Metaverso, NEXUS-U (campus virtual interactivo), SmartCSET + Cartelera Digital y Santander Accesible — con dos modos de uso: automático, con narración por voz para proyectar en eventos, y manual, para explorar cada proyecto y abrir su sitio. Incluye una versión “lite” sin animaciones ni audio para equipos modestos o personas que prefieren movimiento reducido. Construida con Astro y GSAP y desplegada en Cloudflare Pages.
+
+### Atlas del sabor de Colombia — https://frutas.tierraytalento.com/
+
+Rol: Creador & Full-Stack Developer
+Stack: Astro, TypeScript, Datos Abiertos, Visualización de Datos, SEO, Cloudflare
+
+Creé el Atlas del sabor, un proyecto de Tierra y Talento que documenta 86 frutas de Colombia. Cada ficha combina descripción sensorial, usos en cocina, variedades y valores nutricionales, y la cruza con los datos de las Evaluaciones Agropecuarias (EVA): 68 etiquetas de cultivo y registros de 33 departamentos, hasta el detalle de cuántos municipios reportan cada fruta. Incluye catálogo, mapa territorial, comparador de años de producción, recetas y una sección para aprender a cultivar en casa. La portada presenta cada fruta con una animación de “despiece” (cáscara, pulpa, semilla). Es un sitio estático generado con Astro, con datos estructurados (JSON-LD) y servido desde Cloudflare.
+
+### Feria MIA — NaviMía 2026 — https://ferias-mia.pages.dev/eventos/navimia-2026/
+
+Rol: Full-Stack Developer
+Stack: Astro, GSAP, TypeScript, Cloudflare Pages, Formularios, Panel Admin
+
+Desarrollé la plataforma de Feria MIA, la feria creada por mujeres para visibilizar el emprendimiento femenino, y su edición navideña NaviMía 2026 (11 al 13 de diciembre en CENFER, Bucaramanga), que espera más de 180 marcas y 20 mil visitantes. El sitio es multi-evento: cada feria tiene su página con cuenta regresiva, categorías, participantes, programa por día y preguntas frecuentes. Las emprendedoras inscriben su marca en línea adjuntando documentos, y la organización gestiona las solicitudes desde un panel de administración. Incluye consentimiento de cookies y política de tratamiento de datos conforme a la Ley 1581 de 2012. Construida con Astro y GSAP sobre Cloudflare Pages.
 
 ### Asy Neuronal — https://asy-neuronal.com/
 
@@ -130,13 +181,6 @@ Rol: Full-Stack Developer
 Stack: JavaScript, HTML5, CSS3, Diseño Web, Experiencia de Usuario
 
 Diseñé y desarrollé el sitio web corporativo de Distribuciones Pastor Julio Delgado, empresa con cobertura nacional, centros de distribución y miles de clientes. La experiencia presenta su trayectoria, marcas propias, cobertura, centros de distribución, oportunidades laborales y canales de contacto de forma clara para clientes y aliados comerciales.
-
-### Santander Accesible — https://dev.turismo-santander.desarrollos-pablo-carvajal.com/
-
-Rol: Full-Stack Developer
-Stack: JavaScript, HTML5, CSS3, Accesibilidad, Turismo, Experiencia de Usuario
-
-Desarrollé Santander Accesible, una plataforma de turismo inclusivo para la Gobernación de Santander. El proyecto facilita el descubrimiento de destinos y experiencias del departamento con una experiencia orientada a personas con distintas formas de movilidad, visión y audición, conectando el patrimonio regional con una navegación digital más accesible.
 
 ## Otros proyectos
 

@@ -10,7 +10,7 @@ interface Props {
   name?: string;
   title?: string;
   subtitle?: string;
-  currentSection?: 'about' | 'projects' | 'contact' | 'education';
+  currentSection?: 'about' | 'projects' | 'contact' | 'education' | 'experience';
 }
 
 const {
@@ -55,6 +55,17 @@ const {
       aria-current={currentSection === 'about' ? 'true' : undefined}
     >
       Sobre Mí
+    </a>
+    <a
+      href="#section-experience"
+      class:list={[
+        'portfolio-header__link',
+        { 'active': currentSection === 'experience' }
+      ]}
+      data-nav-link="experience"
+      aria-current={currentSection === 'experience' ? 'true' : undefined}
+    >
+      Experiencia
     </a>
     <a
       href="#section-education"

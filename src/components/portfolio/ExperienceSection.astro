@@ -1,0 +1,321 @@
+---
+/**
+ * ExperienceSection Component
+ *
+ * Trayectoria profesional y reconocimientos. Es contenido estático a
+ * propósito (sin animaciones de entrada): es la sección que un reclutador
+ * lee primero y debe ser visible aunque falle el JavaScript.
+ */
+import { experience, recognitions } from '../../data/experience';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+---
+
+<section class:list={['experience-section', className]} aria-labelledby="experience-title">
+  <div class="experience-section__container">
+    <header class="experience-section__header">
+      <h2 id="experience-title" class="experience-section__title">
+        <span class="experience-section__title-accent">Experiencia</span> Profesional
+      </h2>
+      <p class="experience-section__subtitle">
+        Plataformas SaaS en producción, liderazgo técnico y formación de desarrolladores
+      </p>
+    </header>
+
+    <ol class="xp-list">
+      {experience.map((job) => (
+        <li class="xp-card" style={`--xp-color: ${job.color}`}>
+          <div class="xp-card__head">
+            <div class="xp-card__titles">
+              <h3 class="xp-card__role">{job.role}</h3>
+              <p class="xp-card__company">
+                {job.company}
+                <span class="xp-card__location"> · {job.location}</span>
+              </p>
+            </div>
+            <div class="xp-card__meta">
+              <span class="xp-card__period">{job.period}</span>
+              {job.current && <span class="xp-card__badge">Actual</span>}
+              {job.kind === 'teaching' && <span class="xp-card__badge xp-card__badge--alt">Docencia</span>}
+            </div>
+          </div>
+          <ul class="xp-card__highlights">
+            {job.highlights.map((item) => <li>{item}</li>)}
+          </ul>
+          {job.stack && (
+            <ul class="xp-card__stack" aria-label="Tecnologías">
+              {job.stack.map((tech) => <li>{tech}</li>)}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ol>
+
+    <h3 class="experience-section__subheading">Reconocimientos</h3>
+    <ul class="recognition-grid">
+      {recognitions.map((item) => (
+        <li class="recognition-card" style={`--xp-color: ${item.color}`}>
+          <span class="recognition-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+          </span>
+          <div>
+            <h4 class="recognition-card__title">{item.title}</h4>
+            <p class="recognition-card__issuer">{item.issuer} · {item.year}</p>
+            <p class="recognition-card__description">{item.description}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .experience-section {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: clamp(24px, 3.5vh, 48px) 24px clamp(28px, 4vh, 56px);
+    z-index: 2;
+  }
+
+  .experience-section__container {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(18px, 3vh, 28px);
+  }
+
+  .experience-section__header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .experience-section__title {
+    margin: 0;
+    font-size: clamp(1.65rem, 5.5vw, 3rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .experience-section__title-accent {
+    color: var(--accent-color, #00d4ff);
+  }
+
+  .experience-section__subtitle {
+    margin: 0;
+    max-width: 560px;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .experience-section__subheading {
+    margin: 12px 0 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .xp-list,
+  .recognition-grid,
+  .xp-card__stack {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .xp-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .xp-card {
+    padding: 24px 26px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-left: 3px solid var(--xp-color, #00d4ff);
+    border-radius: 16px;
+  }
+
+  .xp-card__head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .xp-card__role {
+    margin: 0 0 4px;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
+  }
+
+  .xp-card__company {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--xp-color, #00d4ff);
+  }
+
+  .xp-card__location {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.55);
+  }
+
+  .xp-card__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .xp-card__period {
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.9);
+    white-space: nowrap;
+  }
+
+  .xp-card__badge {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: rgba(34, 197, 94, 0.18);
+    border: 1px solid rgba(34, 197, 94, 0.45);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #4ade80;
+  }
+
+  .xp-card__badge--alt {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .xp-card__highlights {
+    margin: 14px 0 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .xp-card__highlights li::marker {
+    color: var(--xp-color, #00d4ff);
+  }
+
+  .xp-card__stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 14px;
+  }
+
+  .xp-card__stack li {
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  .recognition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .recognition-card {
+    display: flex;
+    gap: 14px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 3px solid var(--xp-color, #00d4ff);
+    border-radius: 16px;
+  }
+
+  .recognition-card__icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--xp-color, #00d4ff);
+  }
+
+  .recognition-card__title {
+    margin: 0 0 4px;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #fff;
+  }
+
+  .recognition-card__issuer {
+    margin: 0 0 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--xp-color, #00d4ff);
+  }
+
+  .recognition-card__description {
+    margin: 0;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.68);
+  }
+
+  @media (max-width: 700px) {
+    .experience-section {
+      padding: 80px 16px 40px;
+    }
+
+    .xp-card {
+      padding: 20px 18px;
+    }
+
+    .xp-card__head {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .xp-card__meta {
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .recognition-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

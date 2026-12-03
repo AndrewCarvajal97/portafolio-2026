@@ -116,6 +116,113 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: 'santander-accesible',
+    title: 'Santander Accesible',
+    description: 'Plataforma de turismo accesible de Santander, reconocida en INNOVAÉTICA 2026: destinos y experiencias con información de accesibilidad para movilidad, visión y audición.',
+    longDescription: 'Lideré, con aprendices del SENA CSET y en convenio con la Gobernación de Santander, el desarrollo de Santander Accesible — “Ojos, oídos y pasos libres” —, plataforma de turismo accesible reconocida en INNOVAÉTICA 2026 (SENA Regional Santander). Conecta la oferta turística del departamento con personas con distintas formas de movilidad, visión y audición. El frontend es una SPA en React 19 + TypeScript + Vite con mapas MapLibre, animaciones GSAP y pruebas automáticas de accesibilidad (axe) en el pipeline; el backend es una API NestJS con Prisma y Redis que documenté de punta a punta: autenticación con 2FA, permisos por rol, protección CSRF, cifrado a nivel de campo, patrón outbox, feature flags, i18n, observabilidad y cumplimiento de la Ley 1581 de protección de datos.',
+    tags: ['React 19', 'TypeScript', 'NestJS', 'Prisma', 'MapLibre', 'Accesibilidad (WCAG)', 'GSAP'],
+    color: 0x22aa88,
+    image: '/santander-accesible.webp',
+    links: [
+      { type: 'live', url: 'https://dev.turismo-santander.desarrollos-pablo-carvajal.com/' }
+    ],
+    featured: true,
+    year: 2026,
+    role: 'Líder de desarrollo & Arquitecto',
+    challenges: [
+      'Tratar la accesibilidad como requisito verificable y no como intención: pruebas automáticas con axe en CI y navegación completa por teclado y lector de pantalla.',
+      'Modelar la información de accesibilidad de cada destino (movilidad, visión, audición) de forma que se pueda filtrar y comparar, no solo leer.',
+      'Cumplir exigencias de un proyecto público: Ley 1581 de datos personales, 2FA, CSRF, cifrado de campos sensibles y trazabilidad.',
+      'Mantener una experiencia visual rica (video, mapas, animación) sin excluir a quien navega con movimiento reducido o conexión limitada.'
+    ],
+    experience: [
+      'Profundicé en WCAG aplicado: contraste, foco visible, roles ARIA y alternativas a contenido animado.',
+      'Consolidé una base NestJS reutilizable con seguridad, outbox, event bus, feature flags y observabilidad documentados como guías.',
+      'Lideré a un equipo de aprendices del SENA en un proyecto real: reparto de tareas, revisión de código y acompañamiento técnico.',
+      'Aprendí a trabajar con los tiempos, validaciones y requisitos legales de una entidad pública.',
+      'Refiné el uso de mapas vectoriales (MapLibre) para contar un territorio con datos.'
+    ]
+  },
+  {
+    id: 'proyectos-sena-2026',
+    title: 'Proyectos SENA 2026',
+    description: 'Presentación interactiva de los seis desarrollos gestionados en 2026 por el SENA CSET, con modo automático narrado por voz y versión sin animación.',
+    longDescription: 'Diseñé y desarrollé la presentación interactiva “Proyectos SENA 2026” para el Centro de Servicios Empresariales y Turísticos (CSET) del SENA. Recorre los seis desarrollos gestionados en el año — Portal de Metaversos SENA CSET, Supermarket SENA Tycoon, Laboratorio de Gestión Documental en el Metaverso, NEXUS-U (campus virtual interactivo), SmartCSET + Cartelera Digital y Santander Accesible — con dos modos de uso: automático, con narración por voz para proyectar en eventos, y manual, para explorar cada proyecto y abrir su sitio. Incluye una versión “lite” sin animaciones ni audio para equipos modestos o personas que prefieren movimiento reducido. Construida con Astro y GSAP y desplegada en Cloudflare Pages.',
+    tags: ['Astro', 'GSAP', 'TypeScript', 'Cloudflare Pages', 'Accesibilidad (WCAG)', 'Storytelling'],
+    color: 0x39a900,
+    image: '/proyectos-sena-2026.webp',
+    links: [
+      { type: 'live', url: 'https://presentacion-proyectos-sena-2026.pages.dev/', label: 'Presentación' },
+      { type: 'demo', url: 'https://presentacion-proyectos-sena-2026.pages.dev/lite/', label: 'Versión sin animación' }
+    ],
+    featured: true,
+    year: 2026,
+    role: 'Diseño & Desarrollo Front-end',
+    challenges: [
+      'Convertir seis proyectos muy distintos en un solo relato que se sostenga solo en modo automático, sin presentador.',
+      'Sincronizar animación, narración por voz y navegación manual sin que un modo rompa al otro.',
+      'Ofrecer una ruta completa sin animación ni audio con el mismo contenido, no una versión recortada.',
+      'Mostrar vistas previas de sitios externos lentos sin bloquear la presentación.'
+    ],
+    experience: [
+      'Practiqué storytelling de producto para una audiencia institucional no técnica.',
+      'Refiné timelines GSAP largos y reanudables, con control de reproducción.',
+      'Reforcé el diseño de alternativas accesibles como parte del producto y no como añadido.'
+    ]
+  },
+  {
+    id: 'atlas-del-sabor',
+    title: 'Atlas del sabor de Colombia',
+    description: 'Atlas interactivo de 86 frutas colombianas: fichas con sabor, usos y nutrición, mapa de origen por territorio y datos oficiales de producción.',
+    longDescription: 'Creé el Atlas del sabor, un proyecto de Tierra y Talento que documenta 86 frutas de Colombia. Cada ficha combina descripción sensorial, usos en cocina, variedades y valores nutricionales, y la cruza con los datos de las Evaluaciones Agropecuarias (EVA): 68 etiquetas de cultivo y registros de 33 departamentos, hasta el detalle de cuántos municipios reportan cada fruta. Incluye catálogo, mapa territorial, comparador de años de producción, recetas y una sección para aprender a cultivar en casa. La portada presenta cada fruta con una animación de “despiece” (cáscara, pulpa, semilla). Es un sitio estático generado con Astro, con datos estructurados (JSON-LD) y servido desde Cloudflare.',
+    tags: ['Astro', 'TypeScript', 'Datos Abiertos', 'Visualización de Datos', 'SEO', 'Cloudflare'],
+    color: 0xf59e0b,
+    image: '/atlas-del-sabor.webp',
+    links: [
+      { type: 'live', url: 'https://frutas.tierraytalento.com/' }
+    ],
+    featured: true,
+    year: 2026,
+    role: 'Creador & Full-Stack Developer',
+    challenges: [
+      'Normalizar datos públicos de producción agropecuaria (etiquetas de cultivo inconsistentes, municipios y años) para emparejarlos con fichas editoriales de cada fruta.',
+      'Generar cientos de páginas estáticas rápidas a partir de los datos sin perder la sensación de producto interactivo.',
+      'Diseñar una portada con animación de despiece por fruta que degrade bien con movimiento reducido.',
+      'Hacer que mapa, comparador y fichas cuenten la misma historia con la misma fuente de datos.'
+    ],
+    experience: [
+      'Aprendí a construir un pipeline de datos abiertos a contenido: limpieza, cruce y generación estática.',
+      'Profundicé en Astro para sitios de contenido grandes con muy poco JavaScript en cliente.',
+      'Trabajé SEO técnico y datos estructurados para que cada ficha sea citable por buscadores y asistentes de IA.'
+    ]
+  },
+  {
+    id: 'navimia-2026',
+    title: 'Feria MIA — NaviMía 2026',
+    description: 'Plataforma de la feria de mujeres emprendedoras de Santander: sitio del evento, inscripción de marcas con documentos y panel de administración.',
+    longDescription: 'Desarrollé la plataforma de Feria MIA, la feria creada por mujeres para visibilizar el emprendimiento femenino, y su edición navideña NaviMía 2026 (11 al 13 de diciembre en CENFER, Bucaramanga), que espera más de 180 marcas y 20 mil visitantes. El sitio es multi-evento: cada feria tiene su página con cuenta regresiva, categorías, participantes, programa por día y preguntas frecuentes. Las emprendedoras inscriben su marca en línea adjuntando documentos, y la organización gestiona las solicitudes desde un panel de administración. Incluye consentimiento de cookies y política de tratamiento de datos conforme a la Ley 1581 de 2012. Construida con Astro y GSAP sobre Cloudflare Pages.',
+    tags: ['Astro', 'GSAP', 'TypeScript', 'Cloudflare Pages', 'Formularios', 'Panel Admin'],
+    color: 0xe0267a,
+    image: '/navimia-2026.webp',
+    links: [
+      { type: 'live', url: 'https://ferias-mia.pages.dev/eventos/navimia-2026/' }
+    ],
+    featured: true,
+    year: 2026,
+    role: 'Full-Stack Developer',
+    challenges: [
+      'Diseñar una estructura multi-evento para que cada nueva feria se publique sin rehacer el sitio.',
+      'Hacer un formulario de inscripción con carga de documentos que funcione bien desde el celular, que es donde lo llenan las emprendedoras.',
+      'Cumplir la Ley 1581: consentimiento explícito, monitoreo opcional y política de datos visible.',
+      'Lograr una identidad festiva y animada sin penalizar el tiempo de carga en móviles.'
+    ],
+    experience: [
+      'Aprendí a traducir la operación de un evento real (convocatoria, revisión, programa) en flujos de producto simples.',
+      'Refiné formularios largos con validación y adjuntos pensados para usuarios no técnicos.',
+      'Consolidé despliegues en Cloudflare Pages con rutas de administración protegidas.'
+    ]
+  },
+  {
     id: 'asy-neuronal',
     title: 'Asy Neuronal',
     description: 'Empresa de ingeniería de software: agentes IA en producción (MCP, RAG, multi-agente) y modernización de sistemas legados para Colombia y LATAM.',
@@ -451,30 +558,6 @@ export const projects: Project[] = [
       'Aprendí a traducir la operación de una empresa distribuidora en una experiencia digital fácil de explorar.',
       'Refiné la presentación de información de cobertura y contacto para convertir visitas en oportunidades comerciales.',
       'Consolidé criterios de diseño responsive para sitios corporativos con contenido amplio.'
-    ]
-  },
-  {
-    id: 'santander-accesible',
-    title: 'Santander Accesible',
-    description: 'Plataforma de turismo inclusivo para descubrir Santander con información accesible sobre destinos y experiencias.',
-    longDescription: 'Desarrollé Santander Accesible, una plataforma de turismo inclusivo para la Gobernación de Santander. El proyecto facilita el descubrimiento de destinos y experiencias del departamento con una experiencia orientada a personas con distintas formas de movilidad, visión y audición, conectando el patrimonio regional con una navegación digital más accesible.',
-    tags: ['JavaScript', 'HTML5', 'CSS3', 'Accesibilidad', 'Turismo', 'Experiencia de Usuario'],
-    color: 0x22aa88,
-    image: '/santander-accesible.webp',
-    links: [
-      { type: 'live', url: 'https://dev.turismo-santander.desarrollos-pablo-carvajal.com/' }
-    ],
-    featured: true,
-    role: 'Full-Stack Developer',
-    challenges: [
-      'Convertir la oferta turística del departamento en una experiencia sencilla de explorar para públicos diversos.',
-      'Incorporar criterios de turismo inclusivo desde la estructura de contenidos y la navegación.',
-      'Mantener una experiencia visual atractiva sin perder claridad ni legibilidad.'
-    ],
-    experience: [
-      'Profundicé en el diseño de experiencias digitales para turismo accesible e inclusivo.',
-      'Aprendí a comunicar el valor de un territorio combinando contenido institucional y descubrimiento de destinos.',
-      'Refiné decisiones de jerarquía visual y navegación para públicos con necesidades variadas.'
     ]
   }
 ];
