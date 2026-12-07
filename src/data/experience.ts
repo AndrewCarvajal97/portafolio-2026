@@ -46,7 +46,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: 'aia-technology',
-    role: 'Tech Lead & Desarrollador Full-Stack',
+    role: 'Líder técnico y Desarrollador Full-Stack',
     company: 'AIA Technology Inc.',
     location: 'Remoto · Miami, EE. UU.',
     period: 'Jun 2025 - Dic 2026',
@@ -64,7 +64,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: 'texelbit',
-    role: 'Chief Technology Officer (CTO) & Tech Lead',
+    role: 'Desarrollador Full-Stack y Líder técnico (CTO)',
     company: 'Texelbit',
     location: 'Floridablanca, Colombia',
     period: 'Feb 2024 - Nov 2026',

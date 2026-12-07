@@ -1,7 +1,7 @@
 # Pablo Andrés Carvajal Ramírez
 
-> Full-Stack Developer & Tech Leader en Bucaramanga, Santander, Colombia.
-> +3 años construyendo plataformas SaaS de punta a punta: arquitectura limpia
+> Desarrollador Full-Stack y Backend en Bucaramanga, Santander, Colombia.
+> Casi 3 años construyendo plataformas SaaS de punta a punta: arquitectura limpia
 > y escalable, sistemas de pagos en producción, agentes de IA con streaming,
 > integraciones complejas y motores de reglas configurables.
 
@@ -20,8 +20,8 @@ IA y cloud: AI Agents, MCP Servers, RAG, LangChain, LangGraph, n8n, Google Cloud
 ## Experiencia
 
 - Founding Developer — Galatea Labs (dic 2025 - actualidad, remoto)
-- Tech Lead y Desarrollador Full-Stack — AIA Technology Inc., Miami (jun 2025 - dic 2026, remoto)
-- CTO y Tech Lead — Texelbit, Floridablanca (feb 2024 - nov 2026)
+- Líder técnico y Desarrollador Full-Stack — AIA Technology Inc., Miami (jun 2025 - dic 2026, remoto)
+- Desarrollador Full-Stack y Líder técnico (CTO) — Texelbit, Floridablanca (feb 2024 - nov 2026)
 - Capacitador en Desarrollo de Software e IA — S3Media, grupos del SENA CSET (2025 - actualidad)
 - Desarrollador Web en prácticas — Distribuciones Pastor Julio Delgado (2024)
 
