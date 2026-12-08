@@ -33,7 +33,7 @@ export const experience: ExperienceItem[] = [
     role: 'Founding Developer',
     company: 'Galatea Labs',
     location: 'Remoto',
-    period: 'Dic 2025 - Actualidad',
+    period: 'Dic 2025 - Dic 2026',
     current: true,
     kind: 'work',
     highlights: [
@@ -85,7 +85,7 @@ export const experience: ExperienceItem[] = [
     role: 'Capacitador en Desarrollo de Software e Inteligencia Artificial',
     company: 'S3Media · Formación a grupos del SENA – CSET',
     location: 'Bucaramanga, Colombia',
-    period: '2025 - Actualidad',
+    period: '2025 - Dic 2026',
     current: true,
     kind: 'teaching',
     highlights: [
