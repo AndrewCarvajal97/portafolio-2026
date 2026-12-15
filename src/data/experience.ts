@@ -30,14 +30,13 @@ export interface Recognition {
 export const experience: ExperienceItem[] = [
   {
     id: 'galatea-labs',
-    role: 'Founding Developer',
+    role: 'Desarrollador Full-Stack',
     company: 'Galatea Labs',
     location: 'Remoto',
     period: 'Dic 2025 - Dic 2026',
-    current: true,
     kind: 'work',
     highlights: [
-      'Contribuidor principal de una plataforma de compañeros de IA, desde la dirección técnica inicial hasta features de producto de punta a punta.',
+      'Desarrollé features de producto de punta a punta en una plataforma de compañeros de IA.',
       'Construí el frontend inmersivo en React y TypeScript con animaciones GSAP e interfaces 3D con Three.js.',
       'Creé la serie de contenidos técnicos “Building AI Presence” y traduje documentación de investigación de la compañía.'
     ],
@@ -46,13 +45,13 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: 'aia-technology',
-    role: 'Líder técnico y Desarrollador Full-Stack',
+    role: 'Desarrollador Full-Stack',
     company: 'AIA Technology Inc.',
     location: 'Remoto · Miami, EE. UU.',
     period: 'Jun 2025 - Dic 2026',
     kind: 'work',
     highlights: [
-      'Lideré el desarrollo de una plataforma SaaS multi-tenant para restaurantes y catering con NestJS, TypeScript, React 19 y PostgreSQL.',
+      'Desarrollé el backend y el frontend de una plataforma SaaS multi-tenant para restaurantes y catering con NestJS, TypeScript, React 19 y PostgreSQL, y coordiné técnicamente el desarrollo.',
       'Diseñé pagos divididos con Stripe Connect en tres modalidades (plataforma, pool de restaurantes y sucursal directa), con embedded checkout e idempotencia de webhooks.',
       'Construí el tracking de conductores en tiempo real con Server-Sent Events, Redis y PostGIS: actualizaciones GPS de latencia sub-segundo que reemplazaron el polling.',
       'Desarrollé agentes de IA para gerentes de restaurante con APIs de OpenAI y Anthropic, streaming SSE, tool calling y gráficos.',
@@ -64,18 +63,18 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: 'texelbit',
-    role: 'Desarrollador Full-Stack y Líder técnico (CTO)',
+    role: 'Desarrollador Full-Stack',
     company: 'Texelbit',
     location: 'Floridablanca, Colombia',
     period: 'Feb 2024 - Nov 2026',
     kind: 'work',
     highlights: [
-      'Lideré INCConnection Plus para la Universidad INCCA de Colombia: panel administrativo académico y aplicación web y móvil (React Native + Expo) para estudiantes.',
+      'Coordiné técnicamente a un equipo de 4 a 5 desarrolladores y desarrollé INCConnection Plus para la Universidad INCCA de Colombia: panel administrativo académico y aplicación web y móvil (React Native + Expo) para estudiantes.',
       'Integré Google Workspace mediante Domain-Wide Delegation (Calendar, Meet, Drive), cuentas de servicio en Google Cloud y OAuth 2.0 sobre NestJS.',
       'Normalicé el esquema PostgreSQL a 3FN en 118 tablas y diseñé permisos por rol (administrador, docente, estudiante).',
       'Desarrollé Contavía 360, plataforma contable multi-empresa con documentos electrónicos DIAN (XML UBL, CUFE), asientos automáticos, conciliación bancaria y reportería fiscal.',
       'Construí TexelSync, framework NestJS de sincronización e-commerce con VTEX y Shopify (Firestore, Redis, embeddings con Pinecone).',
-      'Lideré Voyagr, app de viajes multiplataforma (iOS, Android y web) con Expo y React Native: servidor MCP para itinerarios con LLMs y autenticación multi-proveedor.'
+      'Desarrollé Voyagr, app de viajes multiplataforma (iOS, Android y web) con Expo y React Native: servidor MCP para itinerarios con LLMs y autenticación multi-proveedor.'
     ],
     stack: ['NestJS', 'React Native', 'Expo', 'PostgreSQL', 'Google Workspace', 'MCP'],
     color: '#22cc88'
@@ -86,10 +85,9 @@ export const experience: ExperienceItem[] = [
     company: 'S3Media · Formación a grupos del SENA – CSET',
     location: 'Bucaramanga, Colombia',
     period: '2025 - Dic 2026',
-    current: true,
     kind: 'teaching',
     highlights: [
-      'Planeo, oriento y evalúo la formación de grupos del programa ADSO del SENA, y registro juicios evaluativos en SOFIA Plus y el LMS institucional.',
+      'Planeé, orienté y evalué la formación de grupos del programa ADSO del SENA, con registro de juicios evaluativos en SOFIA Plus y el LMS institucional.',
       'Diseñé y dicté un curso de agentes de IA para aprendices ADSO 2026 (tool calling, ciclo ReAct, MCP) con TypeScript, Python, Java y Go.',
       'Lideré con aprendices del CSET el desarrollo de Santander Accesible, plataforma de turismo accesible en convenio con la Gobernación de Santander.'
     ],

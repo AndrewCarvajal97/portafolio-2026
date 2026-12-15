@@ -47,10 +47,10 @@ lines.push('IA y cloud: AI Agents, MCP Servers, RAG, LangChain, LangGraph, n8n, 
 lines.push('');
 lines.push('## Experiencia');
 lines.push('');
-lines.push('- Founding Developer — Galatea Labs (dic 2025 - actualidad, remoto)');
-lines.push('- Líder técnico y Desarrollador Full-Stack — AIA Technology Inc., Miami (jun 2025 - dic 2026, remoto)');
-lines.push('- Desarrollador Full-Stack y Líder técnico (CTO) — Texelbit, Floridablanca (feb 2024 - nov 2026)');
-lines.push('- Capacitador en Desarrollo de Software e IA — S3Media, grupos del SENA CSET (2025 - actualidad)');
+lines.push('- Desarrollador Full-Stack — Galatea Labs (dic 2025 - dic 2026, remoto)');
+lines.push('- Desarrollador Full-Stack — AIA Technology Inc., Miami (jun 2025 - dic 2026, remoto)');
+lines.push('- Desarrollador Full-Stack — Texelbit, Floridablanca (feb 2024 - nov 2026)');
+lines.push('- Capacitador en Desarrollo de Software e IA — S3Media, grupos del SENA CSET (2025 - dic 2026)');
 lines.push('- Desarrollador Web en prácticas — Distribuciones Pastor Julio Delgado (2024)');
 lines.push('');
 lines.push('## Reconocimientos');

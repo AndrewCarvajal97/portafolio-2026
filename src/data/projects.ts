@@ -12,7 +12,7 @@ export const projects: Project[] = [
     id: 'aia-platform',
     title: 'AIA Platform',
     description: 'SaaS de gestión de restaurantes y catering con IA, pagos Stripe Connect e integraciones de delivery.',
-    longDescription: 'Tech Leader en AIA Technology. Contribuí al desarrollo de una plataforma SaaS completa para gestión de restaurantes usando NestJS, PostgreSQL, React 19 y TypeScript. Implementé pagos divididos con Stripe Connect (platform, restaurant_pool, direct_branch), integración con Catering Rewards API, y conectores de delivery (DoorDash, Uber Direct, Cartwheel). Trabajé sobre una arquitectura multi-tenant existente en PostgreSQL (stored procedures y auditoría) aportando módulos, integraciones y mejoras. Desarrollé agentes de IA para asistentes de gerentes con streaming SSE y renderizado de gráficos.',
+    longDescription: 'Desarrollador Full-Stack en AIA Technology. Contribuí al desarrollo de una plataforma SaaS completa para gestión de restaurantes usando NestJS, PostgreSQL, React 19 y TypeScript. Implementé pagos divididos con Stripe Connect (platform, restaurant_pool, direct_branch), integración con Catering Rewards API, y conectores de delivery (DoorDash, Uber Direct, Cartwheel). Trabajé sobre una arquitectura multi-tenant existente en PostgreSQL (stored procedures y auditoría) aportando módulos, integraciones y mejoras. Desarrollé agentes de IA para asistentes de gerentes con streaming SSE y renderizado de gráficos.',
     tags: ['NestJS', 'TypeScript', 'React 19', 'PostgreSQL', 'Stripe Connect', 'AI Agents'],
     color: 0x00d4ff,
     image: '/AIA-Landing.webp',
@@ -20,7 +20,7 @@ export const projects: Project[] = [
       { type: 'live', url: 'https://askaia.ai' }
     ],
     featured: true,
-    role: 'Tech Leader & Full-Stack Developer',
+    role: 'Full-Stack Developer',
     challenges: [
       'Implementar pagos divididos a tres bandas (plataforma, pool del restaurante y sucursal directa) garantizando idempotencia y trazabilidad contable.',
       'Trabajar dentro de una arquitectura multi-tenant en PostgreSQL (stored procedures, RLS, auditoría) sin sacrificar rendimiento en consultas analíticas.',
@@ -288,7 +288,7 @@ export const projects: Project[] = [
       { type: 'live', url: 'https://askaia.ai' }
     ],
     featured: true,
-    role: 'Tech Leader & Full-Stack Developer',
+    role: 'Full-Stack Developer',
     challenges: [
       'Diseñar una abstracción de RewardsProvider lo suficientemente expresiva para cubrir el proveedor interno y externos sin filtrar particularidades de cada uno al cliente.',
       'Permitir el switch de proveedor en runtime por usuario, restaurante o tenant, manteniendo el ledger de puntos consistente y auditable.',
@@ -436,7 +436,7 @@ export const projects: Project[] = [
     id: 'galatea-labs',
     title: 'Galatea Labs',
     description: 'Plataforma de productos AI con experiencias visuales inmersivas y animaciones GSAP/Three.js.',
-    longDescription: 'Founding Developer de Galatea Labs. Contribuidor principal en productos potenciados por IA y desarrollo de plataforma. Creé la serie de blogs "Building AI Presence". Desarrollé el frontend con React/TypeScript, animaciones GSAP e interfaces Three.js, creando experiencias visuales inmersivas que reflejan la innovación tecnológica.',
+    longDescription: 'Desarrollador Full-Stack en Galatea Labs. Contribuidor principal en productos potenciados por IA y desarrollo de plataforma. Creé la serie de blogs "Building AI Presence". Desarrollé el frontend con React/TypeScript, animaciones GSAP e interfaces Three.js, creando experiencias visuales inmersivas que reflejan la innovación tecnológica.',
     tags: ['React', 'TypeScript', 'GSAP', 'Three.js', 'AI Integration'],
     color: 0xff00d4,
     image: '/galatealabs.webp',
@@ -444,7 +444,7 @@ export const projects: Project[] = [
       { type: 'live', url: 'https://galatealabs.ai' }
     ],
     featured: true,
-    role: 'Founding Developer',
+    role: 'Full-Stack Developer',
     challenges: [
       'Equilibrar fidelidad visual (Three.js + GSAP) con performance en dispositivos de gama media.',
       'Mantener una identidad de marca premium en cada landing y demo sin sacrificar velocidad de iteración.',
@@ -462,7 +462,7 @@ export const projects: Project[] = [
     id: 'voyagr',
     title: 'Voyagr',
     description: 'App móvil multiplataforma de viajes: descubrimiento de destinos, planificación de trips, mensajería y reconocimiento de lugares con cámara.',
-    longDescription: 'Desarrollador principal y Tech Leader de Voyagr, una app móvil multiplataforma (iOS, Android y web) construida con Expo + React Native y New Architecture. Permite descubrir destinos jerárquicamente (países → estados → ciudades → lugares de interés), planificar viajes (Journey) con itinerarios, intereses y compañeros, mensajería entre viajeros (chats directos, grupales y salas), autenticación multi-proveedor (email, Google, Apple, OTP por email/teléfono) y un módulo de reconocimiento de lugares vía cámara que sube capturas al backend. Arquitectura modular por features con file-based routing (Expo Router 6), patrones de diseño aplicados (Singleton, Factory, Repository, Provider) y consumo de tres APIs REST desacopladas (Auth, Localization y Core). Definí convenciones técnicas, documentación interna y pipeline EAS Build del proyecto.',
+    longDescription: 'Desarrollador principal de Voyagr, una app móvil multiplataforma (iOS, Android y web) construida con Expo + React Native y New Architecture. Permite descubrir destinos jerárquicamente (países → estados → ciudades → lugares de interés), planificar viajes (Journey) con itinerarios, intereses y compañeros, mensajería entre viajeros (chats directos, grupales y salas), autenticación multi-proveedor (email, Google, Apple, OTP por email/teléfono) y un módulo de reconocimiento de lugares vía cámara que sube capturas al backend. Arquitectura modular por features con file-based routing (Expo Router 6), patrones de diseño aplicados (Singleton, Factory, Repository, Provider) y consumo de tres APIs REST desacopladas (Auth, Localization y Core). Definí convenciones técnicas, documentación interna y pipeline EAS Build del proyecto.',
     tags: ['React Native', 'Expo', 'TypeScript', 'Expo Router', 'Reanimated', 'EAS Build'],
     color: 0x00ff88,
     image: '/voyagr.webp',
@@ -470,7 +470,7 @@ export const projects: Project[] = [
       type: 'live', url: 'https://voyagr.com'
     }],
     featured: true,
-    role: 'Tech Leader & Lead Developer',
+    role: 'Full-Stack Developer',
     challenges: [
       'Orquestar tres clientes Axios (Auth, Localization, Core) sobre un singleton BaseWebServices con manejo unificado de tokens y distinción entre endpoints autenticados y de auth.',
       'Integrar tres proveedores de autenticación (email tradicional, Google Sign-In, Apple Sign-In) con almacenamiento seguro (expo-secure-store + AsyncStorage), OTP por email/teléfono y deep linking nativo (`voyagr://auth`).',
@@ -478,7 +478,7 @@ export const projects: Project[] = [
       'Implementar un pipeline de captura multimedia (expo-camera / expo-image-picker) con preview, retake y subida multipart/form-data integrado al flujo de reconocimiento de lugares.'
     ],
     experience: [
-      'Lideré la definición de arquitectura modular por features, convenciones de naming (componentes prefijo "V", servicios sufijo Services) y documentación interna (ARCHITECTURE.md, LLM_GUIDE.md, NAVIGATION.md).',
+      'Definí la arquitectura modular por features, convenciones de naming (componentes prefijo "V", servicios sufijo Services) y documentación interna (ARCHITECTURE.md, LLM_GUIDE.md, NAVIGATION.md).',
       'Apliqué patrones de diseño clásicos (Singleton, Factory, Repository, Provider, Service Cache) sobre TypeScript estricto en un cliente móvil productivo.',
       'Profundicé en el ecosistema Expo moderno: New Architecture habilitada, Expo Router 6 con typed routes, Reanimated 4 con Worklets y EAS Build para distribución.',
       'Maduré decisiones de UX móvil críticas: navegación Stack centralizada (StackNavigationManager), gestión consistente del botón back en Android, i18n y caching de cliente con ServiceCache.'
