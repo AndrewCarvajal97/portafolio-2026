@@ -488,12 +488,11 @@ export const projects: Project[] = [
     id: 'asy-neuronal-agents',
     title: 'asy-neuronal-agents',
     description: 'Framework de agentes AI multi-LLM con cumplimiento SOLID/DI y soporte para múltiples proveedores.',
-    longDescription: 'Creé un framework de agentes AI multi-LLM desde cero con cumplimiento de principios SOLID e inyección de dependencias. Incluye migraciones de SDKs de proveedores y manejo de tool_use de Anthropic. Paquete publicado en NPM para facilitar la integración de múltiples LLMs (OpenAI, Anthropic) en aplicaciones TypeScript/Node.js.',
+    longDescription: 'Creé un framework de agentes AI multi-LLM desde cero con cumplimiento de principios SOLID e inyección de dependencias. Incluye migraciones de SDKs de proveedores y manejo de tool_use de Anthropic. Librería propia para integrar varios LLMs (OpenAI, Anthropic) en aplicaciones TypeScript/Node.js. El repositorio es privado, con acceso por invitación.',
     tags: ['TypeScript', 'Node.js', 'OpenAI', 'Anthropic', 'Multi-LLM'],
     color: 0xffaa00,
     image: '/libreria.webp',
     links: [
-      { type: 'live', url: 'https://www.npmjs.com/package/@andrewcarvajal97/asy-neuronal-agents' },
       { type: 'github', url: 'https://github.com/andrewcarvajal97' }
     ],
     featured: true,
@@ -505,7 +504,7 @@ export const projects: Project[] = [
       'Diseñar una API ergonómica que respete SOLID sin volverse verbose para casos comunes.'
     ],
     experience: [
-      'Aprendí a publicar y mantener un paquete NPM productivo con CI, tipos públicos y semver real.',
+      'Aprendí a mantener una librería propia con CI, tipos públicos y versionado semántico.',
       'Profundicé en patrones de inyección de dependencias aplicados a librerías, no solo a apps.',
       'Refiné mi capacidad de leer SDKs ajenos y abstraer sus contratos sin perder fidelidad.',
       'Adquirí soltura con tool calling y streaming a través de proveedores distintos.'

@@ -168,12 +168,12 @@ Stack: React Native, Expo, TypeScript, Expo Router, Reanimated, EAS Build
 
 Desarrollador principal de Voyagr, una app móvil multiplataforma (iOS, Android y web) construida con Expo + React Native y New Architecture. Permite descubrir destinos jerárquicamente (países → estados → ciudades → lugares de interés), planificar viajes (Journey) con itinerarios, intereses y compañeros, mensajería entre viajeros (chats directos, grupales y salas), autenticación multi-proveedor (email, Google, Apple, OTP por email/teléfono) y un módulo de reconocimiento de lugares vía cámara que sube capturas al backend. Arquitectura modular por features con file-based routing (Expo Router 6), patrones de diseño aplicados (Singleton, Factory, Repository, Provider) y consumo de tres APIs REST desacopladas (Auth, Localization y Core). Definí convenciones técnicas, documentación interna y pipeline EAS Build del proyecto.
 
-### asy-neuronal-agents — https://www.npmjs.com/package/@andrewcarvajal97/asy-neuronal-agents
+### asy-neuronal-agents
 
 Rol: Creator & Maintainer
 Stack: TypeScript, Node.js, OpenAI, Anthropic, Multi-LLM
 
-Creé un framework de agentes AI multi-LLM desde cero con cumplimiento de principios SOLID e inyección de dependencias. Incluye migraciones de SDKs de proveedores y manejo de tool_use de Anthropic. Paquete publicado en NPM para facilitar la integración de múltiples LLMs (OpenAI, Anthropic) en aplicaciones TypeScript/Node.js.
+Creé un framework de agentes AI multi-LLM desde cero con cumplimiento de principios SOLID e inyección de dependencias. Incluye migraciones de SDKs de proveedores y manejo de tool_use de Anthropic. Librería propia para integrar varios LLMs (OpenAI, Anthropic) en aplicaciones TypeScript/Node.js. El repositorio es privado, con acceso por invitación.
 
 ### Distribuciones Pastor Julio Delgado — https://www.dpjd.com/#/
 
